@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Happy New Year, Audinda 💛</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+  <!-- ========== 1. LOGIN PIN ========== -->
+  <section id="lock" class="screen">
+    <div class="lock-card">
+      <img class="lock-dino" src="nailong-cemberut.webp" alt="Nailong cemberut" width="130" height="130">
+      <h1>Wait a second, who's this?</h1>
+      <p id="pinMsg" role="status">Enter our secret PIN first 💛</p>
+      <div class="dots" id="dots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="keypad" id="keypad">
+        <button>1</button><button>2</button><button>3</button>
+        <button>4</button><button>5</button><button>6</button>
+        <button>7</button><button>8</button><button>9</button>
+        <span></span><button>0</button><button data-del aria-label="Delete">⌫</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 2. LOADING ========== -->
+  <section id="loading" class="screen" hidden>
+    <div class="track">
+      <div class="walker"><img src="nailong-jalan.webp" alt="Nailong walking"></div>
+      <div class="road"></div>
+      <div class="bar"><span id="barFill"></span></div>
+    </div>
+    <p id="loadText">Nailong is walking to your heart…</p>
+  </section>
+
+  <!-- ========== OPENING ========== -->
+  <section id="opening" hidden>
+    <div class="curtain left"></div>
+    <div class="curtain right"></div>
+    <div class="open-text">
+      <p>A little surprise for</p>
+      <h2 id="openName">Audinda</h2>
+      <p>Happy New Year 2027 ✨</p>
+    </div>
+    <img class="open-heads" src="nailong-ramai.webp" alt="">
+    <button class="skip" id="skipBtn">Tap to open</button>
+  </section>
+
+  <!-- ========== 3. BERANDA ========== -->
+  <main id="home" hidden>
+    <div class="scrollbar" aria-hidden="true"><span id="scrollFill"></span></div>
+
+    <div class="badge"><b>EL ♥ DIN</b><small>SINCE 13.04.26</small></div>
+
+    <header id="utama" class="top">
+      <div class="pill-title"><span>💛</span> Only for my love</div>
+      <nav>
+        <a href="#utama" class="active">Main</a>
+        <a href="#story">Story</a>
+        <a href="#harapan">Hope</a>
+        <a href="#bunga">Gift</a>
+      </nav>
+      <div class="parade" aria-hidden="true"><div><img src="nailong-ramai.webp" alt=""><img src="nailong-ramai.webp" alt=""></div></div>
+    </header>
+
+    <section class="hero" data-anim="up">
+      <div class="hero-card">
+        <div class="avatar"><img src="nailong-jamur.webp" alt="Nailong"></div>
+        <div>
+          <h2>Welcome,<br>Audinda Nurul Istiqlal</h2>
+          <p>My Girlfriend</p>
+          <span class="chip">Very beautiful</span>
+        </div>
+      </div>
+      <div class="banner">Hi lovee! <b>✦</b></div>
+      <img class="hero-dino" src="nailong-jalan.webp" alt="Nailong waving">
+    </section>
+
+    <section class="year-card" data-anim="pop" id="yearCard">
+      <p>A new year is coming...</p>
+      <div class="year" aria-label="2026 turns into 2027">
+        <span>2</span><span>0</span><span>2</span>
+        <span class="roll"><span class="reel"><em>6</em><em>7</em></span></span>
+      </div>
+      <p id="yearNote">…but you are still the one I love.</p>
+      <div class="countdown" id="countdown"></div>
+    </section>
+
+    <section class="story" id="story" data-anim="left">
+      <div class="initial"><span>H</span><div>appy New<br>Year, My Love</div></div>
+      <p>Our first New Year together. Thank you for making 2026 more beautiful. Here's to more memories, laughter, and years together.</p>
+      <div class="stats">
+        <div><b id="days">0</b><small>days with you</small></div>
+        <div><b>13/04</b><small>My favorite day</small></div>
+        <div><b>∞</b><small>My love</small></div>
+      </div>
+    </section>
+
+    <section class="quote-card" data-anim="right">
+      <div class="quote-head">
+        <div class="pill-yellow">You must know!</div>
+        <button class="love" id="loveBtn" aria-label="Send love">♥</button>
+      </div>
+      <div class="quote-row">
+        <blockquote>“My wish is simple. I want us to stay together, understand each other, and be a home for one another. May everything we fight for lead us, in the end, to the same place.”<cite>(Me, your number one fan)</cite></blockquote>
+        <img src="nailong-jalan.webp" alt="">
+      </div>
+    </section>
+
+    <section id="harapan" class="wishes">
+      <h3 data-anim="up">Our hopes in 2027</h3>
+
+      <article data-anim="left">
+        <img src="nailong-jalan.webp" alt="">
+        <div><h4>See each other more</h4><p>So I can wave at you in person, not just through a text.</p></div>
+      </article>
+      <article data-anim="right">
+        <img class="round" src="nailong-cemberut.webp" alt="">
+        <div><h4>Don't be mad for long</h4><p>It's okay to be upset, as long as you tell me about it after, okeii?</p></div>
+      </article>
+      <article data-anim="left">
+        <img class="round" src="nailong-jamur.webp" alt="">
+        <div><h4>Taking care of each other</h4><p>Hi-yah! Whatever comes our way, we'll face it together.</p></div>
+      </article>
+    </section>
+
+    <section id="bunga" class="ending" data-anim="pop">
+      <h3>One flower for you 🌹</h3>
+      <div class="flower-frame">
+        <img src="nailong-bunga.webp" alt="Nailong holding a rose">
+      </div>
+      <p>Happy New Year 2027, <b>Audinda</b>. May this year bring you health, happiness, and every dream a little closer. And may we always be together.</p>
+      <button class="cta" id="flowerBtn">Accept the flower</button>
+      <p class="reply" id="reply" role="status"></p>
+    </section>
+
+    <div class="stroll" aria-hidden="true"><img src="nailong-jalan.webp" alt=""></div>
+
+    <footer>Made with 💛, especially for you.</footer>
+  </main>
+
+  <div class="taskbar" id="taskbar" hidden>
+    <img src="nailong-ramai.webp" alt="A row of Nailongs peeking">
+    <div>
+      <a href="#utama">🏠 Main</a><a href="#story">📖 Story</a><a href="#harapan">✨ Hope</a><a href="#bunga">🌹 Gift</a>
+    </div>
+  </div>
+
+  <div id="bloom" hidden role="dialog" aria-label="A bouquet for you">
+    <div id="flowers" aria-hidden="true"></div>
+    <div class="bloom-card">
+      <img src="nailong-bunga.webp" alt="Nailong giving you a rose">
+      <h3>All these flowers are for you 💐</h3>
+      <p>I love you, Audinda.</p>
+      <button class="cta" id="closeBloom">Keep them forever</button>
+    </div>
+  </div>
+
+  <div id="sparkles" aria-hidden="true"></div>
+  <div id="fx" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
